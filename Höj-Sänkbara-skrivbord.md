@@ -1,6 +1,6 @@
 ## Höj/Sänkbara skrivbord
 ### Varför det är implementerat:
-För att öka användbarheten av miljön för TKL. 
+För att öka användbarheten av miljön för utbildning och utvärdering.
 
 ### Hur det är implementerat:
 - **Skapandet av borden**
