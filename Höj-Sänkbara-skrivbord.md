@@ -32,4 +32,6 @@ Innan ett skrivbord höjs eller sänks så kontrolleras det så att det inte lä
 - **Skapandet av borden**
 
  I en värld skapad i Spoke, importera de önskade bordsbenen i världen tillsammans med bordsskivan. Bordskivan ska vara osynlig då denna används för kollision samt för att positionera det skrivbordet senare. Skapa en grupp av dessa, positionera dom korrekt (de ska vara korrekt positionerade med varandra om båda har koordinaterna `x:0 y:0 z:0` och döp gruppen till något som börjar med `Desk_Group_` följt av skrivbordstypen samt ett id, tex `Desk_Group_EOW-c_0`. Ha så att koordinaterna för både bordsskivan och bordsbenen är `0 0 0` och ändra istället koordinaterna för gruppen för positionering. Dessutom så ska bordsskivan döpas till något som börjar på `Invisible_Desk_` följt av bordstypen samt ett id, tex `Invisible_Desk_EOW-c_0`. Bordsbenens namn spelar egentligen ingen roll men bör gärna döpas till något som börjar med som tex `Desk_Frame_EOW-c_0`. Efter detta så bör det skapas ett skrivbord när en användare går in i rummet i Hubs.
+
 - **Höj/Sänkning av borden**
+  * **Oculus Quest** gå fram till skrivbordet, placera **vänster** handkontroll på skrivbordet enligt bilden ovan för att få skrivbordet att följa ditt höj/sänkbara. Annars kan 
