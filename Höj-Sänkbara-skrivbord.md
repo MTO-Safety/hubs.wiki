@@ -2,6 +2,8 @@
 ### Varför det är implementerat:
 För att öka användbarheten av miljön för utbildning och utvärdering.
 
+Möjliggöra utvärdering av operatörsbord med placering av skärmar med kostnadseffektiv hårdvara.
+
 ### Hur det är implementerat:
 - **Skapandet av borden**
 
