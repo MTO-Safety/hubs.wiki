@@ -12,7 +12,8 @@ Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-
   > Ifall skrivborden redan finns i miljön då en spelare ansluter pga att någon annan anslutit före så kommer detta kontrolleras genom [adjustable_desk : rad 259 till 282](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L259). Isåfall så identifierar klienten borden och säkerställer att dessa bland annat inte går att flytta med Oculus kontroller, [adjustable_desk : rad 284 till 309](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L284). Ifall denna kontroll inte görs i nuvarande läge så kommer skrivbord skapas varje gång en spelare ansluter. Detta beror på samma anledning som varför man inte kan skapa skrivborden helt i Spoke direkt. Det går inte att flytta objekt skapade i Spoke via Hubs. Alltså måste man skapa objekten i Hubs för att de ska kunna förflyttas (i detta fallet höjas/sänkas).
   
 - **Höj/Sänkning av borden**
-  > Kontrollerna för att höja skrivbordet lades till en
+  > Koden som gör skrivborden höj/sänkbara finns i [character-controller-system : rad 375](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L375) samt [character-controller-system : rad 147](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L147). Ifall en Oculus Quest-kontroll används så kontrolleras ifall den *vänstra* handkontrollen är positionerad enligt bild
+
 
 
 
