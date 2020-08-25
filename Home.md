@@ -1,8 +1,10 @@
 # Virtuell Arbetsplats för Utbildning och Utvärdering
 
-Följande är en beskrivning av de förändringar som har gjorts i kodbasen under projektet. Med diverse användarguider.
+
 
 ## Implementerad funktionalitet
+
+Följande är en beskrivning av de förändringar som har gjorts i Mozilla Hubs kodbas under projektet. Med diverse användarguider.
 
 -[Höj/Sänkbara skrivbord](https://github.com/MTO-Safety/hubs-1/wiki/H%C3%B6j-S%C3%A4nkbara-skrivbord)
 
