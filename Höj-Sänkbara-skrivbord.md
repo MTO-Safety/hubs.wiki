@@ -1,8 +1,8 @@
-### Höj/Sänkbara skrivbord
-#### Varför det är implementerat:
+## Höj/Sänkbara skrivbord
+### Varför det är implementerat:
 För att öka användbarheten av miljön för TKL. 
 
-#### Hur det är implementerat:
+### Hur det är implementerat:
 - **Skapandet av borden**
   > Den största delen av koden för denna funktionaliteten är implementerad i filen [adjustable_desk_spawner](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js). Skrivbordet är uppdelat i ben och skiva, benen är placerade i förväg i Mozilla [Spoke](https://hubs.mozilla.com/spoke) tillsammans med en osynlig bordsskiva som krävs för att få till kollision mellan användare och bordet. Den synliga bordsskivan är uppladdad till Spoke och laddas in som en URL. Detsamma gäller för skärm-bilderna som placeras korrekt på bordsskivan enligt [adjustable_desk_spawner : funktion spawnSnapScreens](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L259). Placeringen av dessa är tyvärr hårdkodade för de olika skrivborden, [koordinater](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L62). En bättre vore ifall man tex placerar osynliga skärmhållare på det osynliga skrivbordet. Detta eller ifall man använder sig av någon ny lösning när hubs implementerar skärm-fästandet, [Feature Request för Hubs, ligger i pipeline för sprint 2 Q3 2020](https://github.com/mozilla/hubs/issues/1324).
 Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-object : rad 174](https://github.com/kallekj/hubs/blob/hubs-cloud/src/components/floaty-object.js#L174).
@@ -24,6 +24,11 @@ Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-
 
   * [userinput/paths : rad 133](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/userinput/paths.js#L133) - Skapande av key binding.
   * [userinput/bindings/xforms : rad 80](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/userinput/bindings/xforms.js#L80) - Skapande av värdesfunktion för key binding.
-Innan ett skrivbord höjs eller sänks så kontrolleras det så att det inte lämnar sitt tillåtna höjdintervall. Detta är hämtat ifrån datablad
-#### Hur det används: 
+Innan ett skrivbord höjs eller sänks så kontrolleras det så att det inte lämnar sitt tillåtna höjdintervall. Detta höjdintervall är hämtat ifrån [detta datablad ifrån ABB](https://search.abb.com/library/Download.aspx?DocumentID=3BSE087013&LanguageCode=en&DocumentPartId=&Action=Launch). 
 
+ > För att någon höjning/sänkning ska göras så måste även avataren vara inom 2 meter ifrån skrivbordets center. Ett exempel på hur detta kontrolleras kan ses här i [character-controller-system : rad 429](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L429)
+
+### Hur det används: 
+- **Skapandet av borden**
+ I en värld skapad i Spoke, importera de önskade bordsbenen i världen tillsammans med bordsskivan. Bordskivan ska vara osynlig då denna används för kollision samt för att positionera det skrivbordet senare. Skapa en grupp av dessa två och döp gruppen till något som börjar med `Desk_Group_` följt av skrivbordstypen samt ett id, tex `Desk_Group_EOW-c_0`. Dessutom så ska bordsskivan döpas till något som börjar på `Invisible_Desk_` följt av bordstypen samt ett id, tex `Invisible_Desk_EOW-c_0`. Bordsbenens namn spelar egentligen ingen roll men bör gärna döpas till något som börjar med som tex "Desk_
+- **Höj/Sänkning av borden**
