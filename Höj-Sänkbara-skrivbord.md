@@ -12,9 +12,11 @@ Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-
   > Ifall skrivborden redan finns i miljön då en spelare ansluter pga att någon annan anslutit före så kommer detta kontrolleras genom [adjustable_desk : rad 259 till 282](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L259). Isåfall så identifierar klienten borden och säkerställer att dessa bland annat inte går att flytta med Oculus kontroller, [adjustable_desk : rad 284 till 309](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L284). Ifall denna kontroll inte görs i nuvarande läge så kommer skrivbord skapas varje gång en spelare ansluter. Detta beror på samma anledning som varför man inte kan skapa skrivborden helt i Spoke direkt. Det går inte att flytta objekt skapade i Spoke via Hubs. Alltså måste man skapa objekten i Hubs för att de ska kunna förflyttas (i detta fallet höjas/sänkas).
   
 - **Höj/Sänkning av borden**
-  > Koden som gör skrivborden höj/sänkbara finns i [character-controller-system : rad 375](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L375) samt [character-controller-system : rad 147](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L147). Ifall en Oculus Quest-kontroll används så kontrolleras ifall den *vänstra* handkontrollen är positionerad enligt bild
+  > Koden som gör skrivborden höj/sänkbara finns i [character-controller-system : rad 375](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L375) samt [character-controller-system : rad 147](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L147). Ifall en Oculus Quest-kontroll används så kontrolleras ifall den *vänstra* handkontrollen är positionerad enligt bilden nedan. Ifall handkontrollen är positionerad i detta läge under 200 ticks samt ifall handkontrollen är inom skrivbordets tillåtna höjd så kommer det skrivbordet i Hubs nu att följa handkontrollen. Detta är till för att använda det med ett riktigt höj/sänkbart skrivbord och görs genom  [character-controller-system : rad 414](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L414). Detta avbryts enkelt genom att flytta handkontrollen i någon annan axel än `y-axeln`.
 
-![handkontroll](https://github.com/MTO-Safety/hubs/blob/master/doc/Handkontroll.jpg | width=50)
+<p align ="center">
+ <img src="https://github.com/MTO-Safety/hubs/blob/master/doc/Handkontroll.jpg" width=50%>
+</p>
 
 
 
