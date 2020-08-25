@@ -1,0 +1,1 @@
+Möjlighet att fästa skärmar på placerade element
