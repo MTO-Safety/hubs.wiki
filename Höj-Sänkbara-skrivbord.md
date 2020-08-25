@@ -22,7 +22,7 @@ Koden som gör skrivborden höj/sänkbara finns i [character-controller-system :
 Oculus Quest användare kan även använda knapparna `b` eller `a` för att höja/sänka, detta görs i [userinput/bindings/oculus-touch-user : rad 730](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/userinput/bindings/oculus-touch-user.js#L730). Detta görs på samma sätt som knapparna för tangentbord läggs till vilket förklaras nedan.
 
 <p align ="center">
- <img src="https://github.com/MTO-Safety/hubs/blob/master/doc/Handkontroll.jpg" width=50%>
+ <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/Handkontroll.jpg" width=50%>
 </p>
 
 
