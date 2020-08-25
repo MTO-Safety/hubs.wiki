@@ -1,1 +1,20 @@
-Höj Sänkbara skrivbord
+### Höj/Sänkbara skrivbord
+#### Varför det är implementerat:
+För att öka användbarheten av miljön för TKL. 
+
+#### Hur det är implementerat:
+- **Skapandet av borden**
+  > Den största delen av koden för denna funktionaliteten är implementerad i filen [adjustable_desk_spawner](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js). Skrivbordet är uppdelat i ben och skiva, benen är placerade i förväg i Mozilla [Spoke](https://hubs.mozilla.com/spoke) tillsammans med en osynlig bordsskiva som krävs för att få till kollision mellan användare och bordet. Den synliga bordsskivan är uppladdad till Spoke och laddas in som en URL. Detsamma gäller för skärm-bilderna som placeras korrekt på bordsskivan enligt [adjustable_desk_spawner : funktion spawnSnapScreens](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L259). Placeringen av dessa är tyvärr hårdkodade för de olika skrivborden, [koordinater](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L62). En bättre vore ifall man tex placerar osynliga skärmhållare på det osynliga skrivbordet. Detta eller ifall man använder sig av någon ny lösning när hubs implementerar skärm-fästandet, [Feature Request för Hubs, ligger i pipeline för sprint 2 Q3 2020](https://github.com/mozilla/hubs/issues/1324).
+Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-object : rad 174](https://github.com/kallekj/hubs/blob/hubs-cloud/src/components/floaty-object.js#L174).
+
+  > I [adjustable_desk_spawner : funktion spawnDesks](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L23)  samt [adjustable_desk_spawner : rad 311](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L311) kan man se att det första som sker är att klienten söker efter objekt-grupper där `Desk_Group` är början på namnet. Dessa är grupper skapade i Spoke och ska innehålla den osynliga bordsskivan (vars namn ska börja med `Invisible_Desk`) och bordsbenen. Om något av dessa två namnen inte stämmer kommer inte den synliga bordsskivan skapas. Man kan även se i [adjustable_desk_spawner : rad 43](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L43) att bordskivans `media-loader` komponent används som en transportör för information som behöver nätverkas. Detta så att andra deltagare ska veta ifall bord redan finns i miljön eller inte vid ankomst.
+   
+  > Ifall skrivborden redan finns i miljön då en spelare ansluter pga att någon annan anslutit före så kommer detta kontrolleras genom [adjustable_desk : rad 259 till 282](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L259). Isåfall så identifierar klienten borden och säkerställer att dessa bland annat inte går att flytta med Oculus kontroller, [adjustable_desk : rad 284 till 309](https://github.com/kallekj/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L284). Ifall denna kontroll inte görs i nuvarande läge så kommer skrivbord skapas varje gång en spelare ansluter. Detta beror på samma anledning som varför man inte kan skapa skrivborden helt i Spoke direkt. Det går inte att flytta objekt skapade i Spoke via Hubs. Alltså måste man skapa objekten i Hubs för att de ska kunna förflyttas (i detta fallet höjas/sänkas).
+  
+- **Höj/Sänkning av borden**
+  > Kontrollerna för att höja skrivbordet lades till en
+
+
+
+#### Hur det används: 
+
