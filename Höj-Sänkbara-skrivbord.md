@@ -19,6 +19,11 @@ Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-
 </p>
 
 
+ > Skrivbord kan även höjas/sänkas med tangentbordet. Detta är implementerat vid [character-controller-system : rad 454](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L454). Detta utförs genom en AFRAME-request och kontrollerna är implementerade filerna 
+  * [userinput/bindings/keyboard-mouse-user : rad 476](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/userinput/bindings/keyboard-mouse-user.js#L476) - Implementation av funktionalitet. 
 
+  * [userinput/paths : rad 133](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/userinput/paths.js#L133) - Skapande av key binding.
+  * [userinput/bindings/xforms : rad 80](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/userinput/bindings/xforms.js#L80) - Skapande av värdesfunktion för key binding.
+Innan ett skrivbord höjs eller sänks så kontrolleras det så att det inte lämnar sitt tillåtna höjdintervall. Detta är hämtat ifrån datablad
 #### Hur det används: 
 
