@@ -1,4 +1,4 @@
-# MTO-Säkerhet Virtuell Arbetsplats
+# Virtuell Arbetsplats för Utbildning och Utvärdering
 
 Följande är en beskrivning av de förändringar som har gjorts i kodbasen under projektet. Med diverse användarguider.
 
@@ -13,6 +13,24 @@ Följande är en beskrivning av de förändringar som har gjorts i kodbasen unde
 -[Chatt-funktioner](https://github.com/MTO-Safety/hubs-1/wiki/Chatt-funktioner)
 
 -[Övrigt](https://github.com/MTO-Safety/hubs-1/wiki/Övrigt)
+
+## Effektmål
+
+I en situation där det saknas tillgång till en fysisk testmiljö är digitala verktyg ett viktigt alternativ.
+
+En virtuell (VR) utbildnings- och utvärderingsmiljö kan ytterligare möjliggöra för olika roller att träffas på distans för att utvärdera system och lösningar.
+
+Syftet med projektet är att utreda hur utbildning och användbarhetsstudier kan genomföras med användare i VR-miljö, t. ex. genom att:
+
+* Utvärdera olika konfigurationer av den fysiska arbetsplatsen som t.ex. bordstorlek, bildskärmsstorlek, placering i rummet.
+
+* Utvärdera informationsinnehåll som symbolstorlek, synvinkelgrad, kontrast etc. (ISO 9241-303)
+
+* Studera kommunikation mellan operatörer, modell för riktande av meddelanden etc. som stöd för standarder och andra arbetsmetoder (t. ex. kommunikationsanalys enligt ISO 11064 och CRIOP).
+
+* Studera hur man kan använda miljön i utbildning, t.ex. utbildning för ordergivning som ofta innebär samarbete mellan fler roller.
+
+* Undersöka hur prestanda (latens) för flera distribuerade skrivbord påverkas vid krav på säker kommunikation.
 
 
 
