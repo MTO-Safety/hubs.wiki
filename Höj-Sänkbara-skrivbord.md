@@ -14,6 +14,7 @@ Dessa skärm-bilder följer med skrivbordet när det höjs/sänks genom [floaty-
 - **Höj/Sänkning av borden**
   > Koden som gör skrivborden höj/sänkbara finns i [character-controller-system : rad 375](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L375) samt [character-controller-system : rad 147](https://github.com/kallekj/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L147). Ifall en Oculus Quest-kontroll används så kontrolleras ifall den *vänstra* handkontrollen är positionerad enligt bild
 
+![handkontroll](https://github.com/MTO-Safety/hubs/blob/master/doc/Handkontroll.jpg?=100)
 
 
 
