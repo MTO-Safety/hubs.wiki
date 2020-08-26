@@ -10,7 +10,7 @@ Följande är en beskrivning av de förändringar som har gjorts i Mozilla Hubs 
 
 -[Möjlighet att fästa skärmar på placerade element](https://github.com/MTO-Safety/hubs/wiki/M%C3%B6jlighet-att-f%C3%A4sta-sk%C3%A4rmar-p%C3%A5-placerade-element)
 
--[Implementation av realtidsklocka](https://github.com/MTO-Safety/hubs/wiki/Implementation-av-realtidsklocka)
+-[Implementation av realtidsklocka](https://github.com/MTO-Safety/hubs/wiki/Implementaion-av-realtidsklocka)
 
 -[Chatt-funktioner](https://github.com/MTO-Safety/hubs/wiki/Chatt-funktioner)
 
