@@ -14,7 +14,18 @@ När en användare sedan skapar en delad skärm eller ett annat objekt som komme
 
 Ifall det `SnapObject` som är närmst är inom räckhåll för den delade skärmen medans användaren håller i den så kommer `SnapObject`et markeras genom [floaty-object : funktion updateSnapTarget](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L73). Ifall inget `SnapObject` är inom räckhåll så avmarkeras det senaste vilket kan ses i [floaty-object : funktion clearSnapTarget](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L85). Dessa är funktioner som kallas vid behov ifrån den delade skärmens `tick` funktion.
 
-Skärmens `tick` funktion kan ses i [floaty-object : funktion tick](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L103) och kallas på varenda system-tick. Det är denna funktionen som kollar igenom miljön ifall någon av de funktionerna som står ovan skall 
+Skärmens `tick` funktion kan ses i [floaty-object : funktion tick](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L103) och kallas på varenda system-tick. Det är denna funktionen som kollar igenom miljön ifall någon av de funktionerna som står ovan skall kallas på (där enda undantaget är i skärmens `remove` funktion som kallas när den delade skärmen tas bort av en användare, detta förklaras längre ner).
+Kontrollen för ifall ett `SnapObjekt` är inom räckhåll kontrolleras var 15e tick (för att spara prestanda) och kan ses i [floaty-object : rad 111] (https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L111). Detta kontrolleras bara ifall en användare håller i skärmdelningen. 
+
+När en användare släpper skärmdelningen så utförs koden i [floaty-object : rad 147](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L147). Ifall ett `SnapObject` då är inom räckhåll så kommer del delade skärmen att fästa sig vid denna med hjälp av funktionerna som visades ovan.
+
+När en skärmdelning blir raderad av en användare så utförs koden vid [floaty-object : rad 276](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L276).
+
+Om en skärmdelning är fäst på ett `SnapObject` som sitter på ett skrivbord så kommer den delade skärmen dessutom att följa med när skrivbordet höjs/sänks. Detta görs via [floaty-object : rad 174](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L174).
+
+<p align ="center">
+ <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/screen-snapping-demo.gif" width=50%>
+</p>
 
 
 ### Hur det används: 
