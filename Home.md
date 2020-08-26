@@ -6,15 +6,15 @@
 
 Följande är en beskrivning av de förändringar som har gjorts i Mozilla Hubs kodbas under projektet. Med diverse användarguider.
 
--[Höj/Sänkbara skrivbord](https://github.com/MTO-Safety/hubs-1/wiki/H%C3%B6j-S%C3%A4nkbara-skrivbord)
+-[Höj/Sänkbara skrivbord](https://github.com/MTO-Safety/hubs/wiki/H%C3%B6j-S%C3%A4nkbara-skrivbord)
 
--[Möjlighet att fästa skärmar på placerade element](https://github.com/MTO-Safety/hubs-1/wiki/M%C3%B6jlighet-att-f%C3%A4sta-sk%C3%A4rmar-p%C3%A5-placerade-element)
+-[Möjlighet att fästa skärmar på placerade element](https://github.com/MTO-Safety/hubs/wiki/M%C3%B6jlighet-att-f%C3%A4sta-sk%C3%A4rmar-p%C3%A5-placerade-element)
 
--[Implementation av realtidsklocka](https://github.com/MTO-Safety/hubs-1/wiki/Implementation-av-realtidsklocka)
+-[Implementation av realtidsklocka](https://github.com/MTO-Safety/hubs/wiki/Implementation-av-realtidsklocka)
 
--[Chatt-funktioner](https://github.com/MTO-Safety/hubs-1/wiki/Chatt-funktioner)
+-[Chatt-funktioner](https://github.com/MTO-Safety/hubs/wiki/Chatt-funktioner)
 
--[Övrigt](https://github.com/MTO-Safety/hubs-1/wiki/Övrigt)
+-[Övrigt](https://github.com/MTO-Safety/hubs/wiki/Övrigt)
 
 ## Effektmål
 
