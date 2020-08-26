@@ -58,12 +58,12 @@ I funktionen [tick()](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/sys
 
 För att flytta på klockan så ändra i konstanterna definerade [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock.js#L5). Koden för att skapa klockan när rummet laddas in finns i [hubs.js](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/hub.js), koden importeras [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/hub.js#L159) och klockan skapas [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/scene-entry-manager.js#L135).
 
+
+![Clock-gif](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/clock-demo.gif)
+
 ### Framtida arbete:
 
 * Implementera så att klockan kan positioneras via ett element skapar i Spokes, för att underlätta positioneringen och göra det lättare att lägga till/ta bort klockan.
 * Reducera antalet punkter som behövs för att rita siffrorna, det borde gå att rita alla siffror med 4 linjer istället för 6 som användes nu.
 * Byt från [THREE.Line](https://threejs.org/docs/#api/en/objects/Line) till [THREE.MeshLine](https://github.com/spite/THREE.MeshLine) för att kunna ändra tjocklet osv på linjerna.
 * Ta bort redundant kod.
-
-
-https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/clock-demo.gif
