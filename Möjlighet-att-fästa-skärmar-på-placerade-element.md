@@ -25,7 +25,7 @@ Om en skärmdelning är fäst på ett `SnapObject` som sitter på ett skrivbord 
 
 
 
-### Hur det används: 
+## Hur det används: 
 För att skapa ett `SnapObject` så lägger man till en bild antingen i Spoke eller via klienten i Hubs. Ett exempel på att lägga till via klienten kan ses i [adjustable_desk_spawner : rad 161](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L161). 
 Det viktiga är att objektets namn är `SnapObject` för att klienten sedan ska kunna identifiera objektet.
 
