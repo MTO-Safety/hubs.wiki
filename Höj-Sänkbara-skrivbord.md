@@ -1,10 +1,10 @@
-## Höj/Sänkbara skrivbord
-### Varför det är implementerat:
+# Höj/Sänkbara skrivbord
+## Varför det är implementerat:
 För att öka användbarheten av miljön för utbildning och utvärdering.
 
 Möjliggöra utvärdering av operatörsbord med placering av skärmar med kostnadseffektiv hårdvara.
 
-### Hur det är implementerat:
+## Hur det är implementerat:
 - **Skapandet av borden**
 
 Den största delen av koden för denna funktionaliteten är implementerad i filen [adjustable_desk_spawner](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js). Skrivbordet är uppdelat i ben och skiva, benen är placerade i förväg i Mozilla [Spoke](https://hubs.mozilla.com/spoke) tillsammans med en osynlig bordsskiva som krävs för att få till kollision mellan användare och bordet samt positionering. Den synliga bordsskivan är uppladdad till Spokes server och laddas in via en URL till Hubs. Detsamma gäller för skärm-bilderna som placeras korrekt på bordsskivan enligt [adjustable_desk_spawner : funktion spawnSnapScreens](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L161). Placeringen av dessa är tyvärr hårdkodad för de olika skrivborden, [koordinater](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L62). En bättre lösning vore ifall man tex placerar osynliga skärmhållare på det osynliga skrivbordet. Detta eller ifall man använder sig av någon ny lösning när hubs implementerar skärm-fästandet, [Feature Request för Hubs, ligger i pipeline för sprint 2 Q3 2020](https://github.com/mozilla/hubs/issues/1324).
@@ -39,7 +39,7 @@ Innan ett skrivbord höjs eller sänks så kontrolleras det så att det inte lä
 
 För att någon höjning/sänkning ska göras så måste även avataren vara inom 2 meter ifrån skrivbordets center. Ett exempel på hur detta kontrolleras kan ses här i [character-controller-system : rad 429](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/character-controller-system.js#L429)
 
-### Hur det används: 
+## Hur det används: 
 - **Skapandet av borden**
 
 I en värld skapad i Spoke, importera de önskade bordsbenen i världen tillsammans med bordsskivan. Bordskivan ska vara osynlig då denna används för kollision samt för att positionera det synliga skrivbordet senare. Skapa en grupp av dessa, de ska positioneras så de har koordinaterna `x:0 y:0 z:0` relativt mot gruppen. Döp sedan gruppen till något som börjar med `Desk_Group_` följt av skrivbordstypen samt ett id, tex `Desk_Group_EOW-c_0`. Vid förflyttning av bord, ändra istället positionen av den skapade gruppen istället för de två individuella delarna. Dessutom så ska bordsskivan döpas till något som börjar på `Invisible_Desk_` följt av bordstypen samt ett id, tex `Invisible_Desk_EOW-c_0`. Bordsbenens namn spelar egentligen ingen roll men bör gärna döpas till något som börjar med som tex `Desk_Frame_EOW-c_0`. Efter detta så bör det skapas ett skrivbord när en användare går in i rummet i Hubs.
@@ -49,7 +49,7 @@ I en värld skapad i Spoke, importera de önskade bordsbenen i världen tillsamm
   * **Oculus Quest:** Gå fram till skrivbordet, placera **vänster** handkontroll på skrivbordet enligt bilden ovan för att få skrivbordet att följa ditt höj/sänkbara. Annars kan du använda knapparna `b` för att höja skrivbordet och `a` för att sänka det.
   * **Tangentbord:** Gå fram till skrivbord och tryck på `u` för att höja skrivbordet och på `n` för att sänka det.
 
-### Framtida arbete
+## Framtida arbete
 
 Enligt utvecklarna bör en mer koden för skapandet av skrivbord ses över och eventuellt skrivas om från grunden. Detta bör göras när Hubs har implementerat funktionaliteten för objekt som man kan fästa objekt på (skärmar). Detta då en mer dynamisk variant bör skapas för att förbättra möjligheten att lägga in fler skrivbord och undvika hårdkodning.
 
