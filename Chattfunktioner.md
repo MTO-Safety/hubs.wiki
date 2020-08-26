@@ -25,7 +25,9 @@ För att skapa ett chatt-kommando så behöver man göra följande:
 ### /height 
 Höjden av en avatar ställs in genom att räkna ut förhållandet mellan hubs system med att sätta en *skala* på avataren mot höjden i cm, mer info [här](). Denna uträkning görs i  [message-dispatch : funktion setAvatarToHeight](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L87) och kallas av kommandot som kan finnas [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L118). Användare kan skriva in en höjd mellan 1 och 2.5m som höjd. Här kan man även se att användare kan använda andra kommandon, dessa är `show` och `reset`. Funktionen `show` låter en användare veta sin nuvarande höjd i centimeter och `reset` återställer höjden till den ordinarie som sätts när en användare ansluter till rummet som är ca 1.6m.
 ### /distancetoscreen
+Denna funktion kan hittas vid [message-dispatch : funktion distancetoscreen](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L183) och kan användas för att antingen hämta avståndet från sin egen avatar till sin egen delade skärm genom att endast skriva `/distancetoscreen`. Den kan även användas för att få avståndet mellan en annan avatar och dennes skärm genom att skriva `/distancetoscreen <avatar-namn>`. Ifall en användare inte skriver in ett avatar namn så identifieras skärmdelningen för denne avatar enligt [message-dispatch : rad 207](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L207). Om en användare istället vill veta avståndet för en annan användare så identifieras först avataren med det inmatade namnet och sedan dennes skärm enligt [message-dispatch : rad 189](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L189).
 
+Sedan tas kamera-objektet för den valda avataren fram enligt [message-dispatch : rad 218](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L218) och avståndet mellan denna och den valda skärmdelningen beräknas sedan enligt [message-dispatch : 223](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/message-dispatch.js#L223).
 ### /spawnimage
 
 ## Hur det används:
@@ -33,7 +35,7 @@ Höjden av en avatar ställs in genom att räkna ut förhållandet mellan hubs s
 ### /height 
 En användare som vill ändra sin höjd till tex 1.8m skriver `/height 1.8`. Om användaren sedan vill säkerställa att hens höjd blev korrekt inställd kan hen skriva in `/height show`. Känner användaren sedan att hen vill återgå till ursprungshöjden så skriver hen `/height reset`.
 ### /distancetoscreen
-
+Ifall en användare vill veta avståndet mellan sin egen avatar och delade skärm så skriver hen `/distancetoscreen`. Om användare istället vill kontrollera avståndet mellan en annan användare och dess delade skärm så skriver hen `/distancetoscreen <avatarnamn>`.
 ### /spawnimage
 
 ## Framtida arbete:
