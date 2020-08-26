@@ -1,10 +1,10 @@
-### Möjlighet att fästa skärmar på placerade element
+ Möjlighet att fästa skärmar på placerade element
 
-### Varför det är implementerat:
+## Varför det är implementerat:
 
 För att kunna utföra simulerade scenarion med miljön så behöver man kunna använda de placerade skärmarna på skrivborden. Detta tillsammans med att [Mozilla Hubs](https://hubs.mozilla.com/) i dagsläget inte har något stöd för att smidigt positionera skärmdelningar gör att denna funktionalitet var behövde implementeras. Detta kan då användas till att till exempel fästa en skärm med spelet [Hallbergsfjärren](https://www.sjk.se/ovriga-produkter/) ska kunna placeras på skrivbordsskärmarna.
 
-### Hur det är implementerat:
+## Hur det är implementerat:
 
 Implementationen är baserad på en [Gist av Utopiah (Fabien Benetou)](https://gist.github.com/Utopiah/f2b11a8026030b726ecc8c8c9430a9b4) och är implementerad i filen [floaty-object](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js). 
 
@@ -34,6 +34,6 @@ För att fästa en delad skärm eller video på ett `SnapObject` så drar man he
  <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/screen-snapping-demo.gif" width=75%>
 </p>
 
-### Framtida arbete:
+## Framtida arbete:
 
 Det framtida arbetet för denna funktionalitet beror på vad Hubs tar för riktning med sin implementation av denna funktionalitet. Detta diskuteras i [Feature Request för Hubs, ligger i pipeline för sprint 2 Q3 2020](https://github.com/mozilla/hubs/issues/1324). Förmodligen kommer dessa `Media-Frames` inte kunna förflyttas via klienten om de skapas i Spoke och behöver då skapas av klienten i sig. Det som kommer vara den stora skillnaden är att man borde skapa dessa `Media-Frames` istället för att skapa vanliga bilder med ett speciellt namn. Det vore mycket bättre att använda sig av Hubs inbyggda kollisioner som alltid beräknas av deras fysiksystem. 
