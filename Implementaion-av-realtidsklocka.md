@@ -9,8 +9,8 @@ Klockan är främst uppdelad i två filer, [digital-clock.js](https://github.com
 
 Klockan olika delar är uppdelad i grupper för att underlätta positioneringen av siffrorna och själva klockan i sig.
 
-+- clockGroup
-|- secGroup
++-- clockGroup
+- secGroup
 | |- secGroupLow
 | |- secGroupHigh
 |- minGroup
