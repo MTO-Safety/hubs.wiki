@@ -23,11 +23,12 @@ När en skärmdelning blir raderad av en användare så utförs koden vid [float
 
 Om en skärmdelning är fäst på ett `SnapObject` som sitter på ett skrivbord så kommer den delade skärmen dessutom att följa med när skrivbordet höjs/sänks. Detta görs via [floaty-object : rad 174](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/components/floaty-object.js#L174).
 
-<p align ="center">
- <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/screen-snapping-demo.gif" width=50%>
-</p>
 
 
 ### Hur det används: 
+
+<p align ="center">
+ <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/screen-snapping-demo.gif" width=50%>
+</p>
 
 ### Framtida arbete:
