@@ -26,9 +26,14 @@ Om en skärmdelning är fäst på ett `SnapObject` som sitter på ett skrivbord 
 
 
 ### Hur det används: 
+För att skapa ett `SnapObject` så lägger man till en bild antingen i Spoke eller via klienten i Hubs. Ett exempel på att lägga till via klienten kan ses i [adjustable_desk_spawner : rad 161](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/adjustable_desk_spawner.js#L161). 
+Det viktiga är att objektets namn är `SnapObject` för att klienten sedan ska kunna identifiera objektet.
 
+För att fästa en delad skärm eller video på ett `SnapObject` så drar man helt enkelt den delade skärmen till ens önskade `SnapObject` och släpper. Detta visas i videon nedan.
 <p align ="center">
- <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/screen-snapping-demo.gif" width=50%>
+ <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/screen-snapping-demo.gif" width=75%>
 </p>
 
 ### Framtida arbete:
+
+Det framtida arbetet för denna funktionalitet beror på vad Hubs tar för riktning med sin implementation av denna funktionalitet. Detta diskuteras i [Feature Request för Hubs, ligger i pipeline för sprint 2 Q3 2020](https://github.com/mozilla/hubs/issues/1324). Förmodligen kommer dessa `Media-Frames` inte kunna förflyttas via klienten om de skapas i Spoke och behöver då skapas av klienten i sig. Det som kommer vara den stora skillnaden är att man borde skapa dessa `Media-Frames` istället för att skapa vanliga bilder med ett speciellt namn. Det vore mycket bättre att använda sig av Hubs inbyggda kollisioner som alltid beräknas av deras fysiksystem. 
