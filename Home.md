@@ -12,7 +12,7 @@ Följande är en beskrivning av de förändringar som har gjorts i Mozilla Hubs 
 
 -[Implementation av realtidsklocka](https://github.com/MTO-Safety/hubs/wiki/Implementaion-av-realtidsklocka)
 
--[Chatt-funktioner](https://github.com/MTO-Safety/hubs/wiki/Chatt-funktioner)
+-[Chatt-funktioner](https://github.com/MTO-Safety/hubs/wiki/Chattfunktioner)
 
 -[Övrigt](https://github.com/MTO-Safety/hubs/wiki/Övrigt)
 
