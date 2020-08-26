@@ -12,7 +12,7 @@ De olika chatt-funktionerna är de följande:
 För att låta en användare utvärdera miljön med en inställd höjd. Detta bidrar till att en arbetsplats kan vara bättre anpassad till människor av varierande höjd.
 
 ### /distancetoscreen
-Detta är implementerat för användas till utvärdering av miljö. Där man kan se ifall en användare är vid ett bra avstånd till skärmen.
+Detta är implementerat för användas till utvärdering av miljö. Där man kan se ifall en användare är vid ett bra avstånd till skärmen. (ISO 9241-303)
 ### /spawnimage
 För att låta en instruktör skapa en bild med arbetsuppgifter framför en användare eller sig själv. Det kan till exempel vara en checklista eller ett case som skall lösas.
 
@@ -40,9 +40,18 @@ När en avatar är hämtad så kommer bilden att placeras framför den med hjäl
 ## Hur det används:
 
 ### /height 
-En användare som vill ändra sin höjd till tex 1.8m skriver `/height 1.8`. Om användaren sedan vill säkerställa att hens höjd blev korrekt inställd kan hen skriva in `/height show`. Känner användaren sedan att hen vill återgå till ursprungshöjden så skriver hen `/height reset`.
+I chatten, skriv något av följande:
+* `\height value` för att ändra avatarhöjd.
+  * `value` är ett värde i meter mellan 1 till 2.5m
+* `\height reset` för att återställa avatarhöjd.
+* `\height show` för att få reda på avatarhöjd.
+
 ### /distancetoscreen
-Ifall en användare vill veta avståndet mellan sin egen avatar och delade skärm så skriver hen `/distancetoscreen`. Om användare istället vill kontrollera avståndet mellan en annan användare och dess delade skärm så skriver hen `/distancetoscreen <avatarnamn>`.
+
+I chatten, skriv något av följande:
+* `\distancetoscreen` för att se avståndet mellan egen avatar och delad skärm.
+* `\distancetoscreen name` för att se avståndet mellan annan avatar och delad skärm.
+  * `name` är namn på användare.
 
 ### /spawnimage
 
@@ -54,6 +63,9 @@ I chatten, skriv något av följande:
   * `url` är en bildlänk.
 
 ## Framtida arbete:
-
+### /height 
+Gör mer noggrann undersökning på hur noga höjden stämmer när den ställs in.
+### /distancetoscreen
+En  funktion för att kunna se synvinkelgrad vore något man kan ta fram ur denna funktionen. (ISO 9241-303)
 ### /spawnimage
 * Fixa en check så att endast bild URL kan godkänns, tror en sådan funktion finns implementerad i `media-loader`.
