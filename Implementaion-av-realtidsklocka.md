@@ -64,3 +64,6 @@ För att flytta på klockan så ändra i konstanterna definerade [här](https://
 * Reducera antalet punkter som behövs för att rita siffrorna, det borde gå att rita alla siffror med 4 linjer istället för 6 som användes nu.
 * Byt från [THREE.Line](https://threejs.org/docs/#api/en/objects/Line) till [THREE.MeshLine](https://github.com/spite/THREE.MeshLine) för att kunna ändra tjocklet osv på linjerna.
 * Ta bort redundant kod.
+
+
+https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/clock-demo.gif
