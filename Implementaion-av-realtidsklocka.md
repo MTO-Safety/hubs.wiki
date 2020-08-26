@@ -58,8 +58,9 @@ I funktionen [tick()](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/sys
 
 För att flytta på klockan så ändra i konstanterna definerade [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock.js#L5). Koden för att skapa klockan när rummet laddas in finns i [hubs.js](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/hub.js), koden importeras [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/hub.js#L159) och klockan skapas [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/scene-entry-manager.js#L135).
 
-
-![Clock-gif](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/clock-demo.gif)
+<p align ="center">
+ <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/clock-demo.gif" width=50%>
+</p>
 
 ### Framtida arbete:
 
