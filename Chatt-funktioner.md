@@ -6,4 +6,4 @@ Chatt funktioner
 
 ### Hur det används:
  
-### Framtida arbete
+### Framtida arbete:
