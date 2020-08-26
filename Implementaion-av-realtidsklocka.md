@@ -1,9 +1,9 @@
 Implementaion av realtidsklocka
 
-### Varför det är implementerat:
+## Varför det är implementerat:
 Som tågklarerare arbetar man tillsammans i ett kontrollrum där alla noteringar sker med en tidstämpel. På tågledningscetralerna finns det en digital klocka som visar `hh:mm:ss` med svart bakgrund och röd text, likt den som är implementerad i miljön. Denna klocka skapar även en verklighetsförankring och ger en mer immersiv upplevelse.
 
-### Hur det är implementerat:
+## Hur det är implementerat:
 
 Klockan är främst uppdelad i två filer, [digital-clock.js](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock.js) där all kod för implementationen finns och [digital-clock-lines.json](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock-lines.json) som är ett uppslagsverk för alla punkter som streck dras emellan vid rendering.
 
@@ -54,7 +54,7 @@ Varje grupp av tre rader är en linje, threejs använder tre punkter per linje f
 
 I funktionen [tick()](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock.js#L134) hämtas den aktuella tiden och värdet skickas till uppdateringsfunktionerna för respektive enhet. I t.ex. [updateSec(s)](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock.js#L154) så uppdateras klockan genom att punkterna flyttas till sina nya positioner och på så sätt "ritas" en ny klocka. Detta gör så att man inte behöver skapa nya element vid varje uppdatering av klockan, utan det räcker med att flytta positionen för dom.
 
-### Hur det används: 
+## Hur det används: 
 
 För att flytta på klockan så ändra i konstanterna definerade [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/systems/digital-clock.js#L5). Koden för att skapa klockan när rummet laddas in finns i [hubs.js](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/hub.js), koden importeras [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/hub.js#L159) och klockan skapas [här](https://github.com/MTO-Safety/hubs/blob/hubs-cloud/src/scene-entry-manager.js#L135).
 
@@ -62,7 +62,7 @@ För att flytta på klockan så ändra i konstanterna definerade [här](https://
  <img src="https://github.com/MTO-Safety/hubs/blob/hubs-cloud/doc/clock-demo.gif" width=50%>
 </p>
 
-### Framtida arbete:
+## Framtida arbete:
 
 * Implementera så att klockan kan positioneras via ett element skapar i Spokes, för att underlätta positioneringen och göra det lättare att lägga till/ta bort klockan.
 * Reducera antalet punkter som behövs för att rita siffrorna, det borde gå att rita alla siffror med 4 linjer istället för 6 som användes nu.
