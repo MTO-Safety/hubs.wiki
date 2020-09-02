@@ -54,4 +54,4 @@ I en värld skapad i Spoke, importera de önskade bordsbenen i världen tillsamm
 Enligt utvecklarna bör en mer koden för skapandet av skrivbord ses över och eventuellt skrivas om från grunden. Detta bör göras när Hubs har implementerat funktionaliteten för objekt som man kan fästa objekt på (skärmar). Detta då en mer dynamisk variant bör skapas för att förbättra möjligheten att lägga in fler skrivbord och undvika hårdkodning.
 
 En undersökning bör dessutom göras för att lösa problemet med att Oculus Quest tror att golvet i verkliga världen rör sig när det virtuella skrivbordet följer det verkliga. 
-Oculus version: 
+Oculus version: R20
