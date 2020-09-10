@@ -26,7 +26,7 @@ Syftet med projektet är att utreda hur utbildning och användbarhetsstudier kan
 
 * [Utvärdera olika konfigurationer av den fysiska arbetsplatsen](https://github.com/MTO-Safety/hubs/wiki/Utv%C3%A4rdera-olika-konfigurationer-av-den-fysiska-arbetsplatsen) som t.ex. bordstorlek, bildskärmsstorlek, placering i rummet.
 
-* Utvärdera informationsinnehåll som symbolstorlek, synvinkelgrad, kontrast etc. (ISO 9241-303)
+* [Utvärdera informationsinnehåll som symbolstorlek, synvinkelgrad, kontrast](https://github.com/MTO-Safety/hubs/wiki/Utv%C3%A4rdera-informationsinneh%C3%A5ll-som-symbolstorlek,-synvinkelgrad,-kontrast) etc. (ISO 9241-303)
 
 * Studera kommunikation mellan operatörer, modell för riktande av meddelanden etc. som stöd för standarder och andra arbetsmetoder (t. ex. kommunikationsanalys enligt ISO 11064 och CRIOP).
 
