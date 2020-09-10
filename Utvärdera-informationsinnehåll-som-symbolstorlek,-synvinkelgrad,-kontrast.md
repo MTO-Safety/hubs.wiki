@@ -1,0 +1,5 @@
+Mozilla hubs kan dela standard program i Linux, Windows och Mac-miljö. Både prototyp och produktionsmjukvara kan utvärderas modeller av displaymiljöer operatörsrum
+Projektet har arbetat med hårdvara som Oculus Quest och GO (10-13 Pixels Per Degree (PPD)) som inte har tillräckligt hög upplösning för att kunna användas för att utvärdera informationsinnehåll. Projektet har identifierat alternativa lösningar som finns tillgängliga på marknaden för att utvärdera informationsinnehåll som IFE Create projektet (https://ife.no/en/Service/hvrc-create/) och proprietära plugin till Sketchup (ABB Controlroom Solutions) för att utvärdera symbolstorlek, synvinkelgrad och kontrast.
+
+**Framtida arbete**
+Högupplösta displaytekniker som t.ex. Varjos headset (https://varjo.com/products/) med högre upplösning (60+ PPD) möjliggör att både subjektivt och objektivt utvärdera kompletta operatörsmiljöer.
