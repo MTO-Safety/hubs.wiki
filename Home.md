@@ -30,6 +30,6 @@ Syftet med projektet är att utreda hur utbildning och användbarhetsstudier kan
 
 * Studera kommunikation mellan operatörer, modell för riktande av meddelanden etc. som stöd för standarder och andra arbetsmetoder (t. ex. kommunikationsanalys enligt ISO 11064 och CRIOP).
 
-* Studera hur man kan använda miljön i utbildning, t.ex. utbildning för ordergivning som ofta innebär samarbete mellan fler roller.
+* [Studera hur man kan använda miljön i utbildning](https://github.com/MTO-Safety/hubs/wiki/Studera-hur-man-kan-anv%C3%A4nda-milj%C3%B6n-i-utbildning), t.ex. utbildning för ordergivning som ofta innebär samarbete mellan fler roller.
 
 * Undersöka hur prestanda (latens) för flera distribuerade skrivbord påverkas vid krav på säker kommunikation.
