@@ -24,7 +24,7 @@ En virtuell (VR) utbildnings- och utvärderingsmiljö kan ytterligare möjliggö
 
 Syftet med projektet är att utreda hur utbildning och användbarhetsstudier kan genomföras med användare i VR-miljö, t. ex. genom att:
 
-* Utvärdera olika konfigurationer av den fysiska arbetsplatsen som t.ex. bordstorlek, bildskärmsstorlek, placering i rummet.
+* [Utvärdera olika konfigurationer av den fysiska arbetsplatsen](https://github.com/MTO-Safety/hubs/wiki/Utv%C3%A4rdera-olika-konfigurationer-av-den-fysiska-arbetsplatsen) som t.ex. bordstorlek, bildskärmsstorlek, placering i rummet.
 
 * Utvärdera informationsinnehåll som symbolstorlek, synvinkelgrad, kontrast etc. (ISO 9241-303)
 
